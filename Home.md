@@ -14,4 +14,8 @@ The current roadmap is as follows:
 4. Provide a notebook for each service 7 out of 25 are done right now (aug 2014)
 5. New services on requests but for sure, a few need to be adedd to complete the span of services covered by bioservices such as 
    1. Ensembl
+
+## Information
+
+http://www.grouthbio.com/Genome_Software_Service.php
    
